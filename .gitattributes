@@ -1,3 +1,5 @@
 * text=auto eol=lf
 *.png binary
 *.csv -text
+*.pdf binary
+*.jpg binary
