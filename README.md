@@ -4,6 +4,8 @@ Observability of Cross-View Projections in Coordinated Visualizations
 
 课程作品展 · 草方块组　|　成员 **范玉玺、周昱醒**　|　指导教师 **周杰辉**
 
+[中文 A3 海报](poster/AlgePrism_A3_CN.pdf) · [English A3 poster](poster/AlgePrism_A3_EN.pdf) · [LaTeX](poster/)
+
 [English](#english) · [理论与证明](theory/THEOREM_BRUSH_GRANULARITY.md) · [实验协议](stage9_browser_demo/PROTOCOL.md) · [逐条结果](stage9_browser_demo/summary_case1.csv) · [源码](stage9_browser_demo/src/)
 
 ## 两张图一模一样，为什么只有一张正确？
@@ -86,5 +88,3 @@ The command checks the exported files, figures and reported tables offline. It d
 | `ALGEPRISM_CHROMIUM` | Chromium 1255 · executable | `stage9_browser_demo/local/chrome-headless-shell.exe` |
 | `ALGEPRISM_JS` | Vega 6.4.2 and Vega-Lite 6.4.1 | `stage9_browser_demo/local/` |
 | `ALGEPRISM_FONT` | 字体 · Arial | `stage9_browser_demo/local/arial.ttf` |
-
-[海报预留目录 · Poster files](poster/README.txt)

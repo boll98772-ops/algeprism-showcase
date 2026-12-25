@@ -1,0 +1,25 @@
+% AlgePrism 计算机图形学课程作品展海报（全项目概括终版 · 中文）
+\newcommand{\CGCourse}{计算机图形学课程作品展}
+\newcommand{\CGTerm}{2026 秋 · 草方块组}
+\newcommand{\CGTitle}{刷选何时可验证？协调多视图投影的可观测性验证}
+\newcommand{\CGAuthors}{项目成员：范玉玺（组长）、周昱醒\qquad 指导教师：周杰辉}
+\newcommand{\CGCaption}{Teaser 主图｜以切桶刷选为贯通示例：原图与等成本冗余边际均无法区分守恒错配（UNKNOWN）；补充独立联合读数后实现首次分叉（PASS / FAIL）。}
+\newcommand{\CGGoal}{项目目标}
+\newcommand{\CGGoalText}{协调多视图可视化中，刷选联动常出现“总量守恒但类别分布错误”的静默偏差。本项目面向 Vega-Lite 与 Mosaic 双生态构建 AlgePrism 验证框架：建立刷选粒度与分箱对齐的充要判据，诊断跨视图投影盲区，并在不改动原交互任务的前提下补全最小公开联合读数以实现三值可追溯验证。}
+\newcommand{\CGMethod}{实现方法}
+\newcommand{\CGCompare}{全系统验证：公开层补证分叉与多配置枚举对照}
+\newcommand{\CGLeftNote}{（a）原粗分箱与等成本冗余边际：A/B 零像素差异，均判 UNKNOWN}
+\newcommand{\CGRightNote}{（b）补充独立细联合计数（同权限与预算）：世界 A 判 PASS，B 判 FAIL}
+\newcommand{\CGResults}{结果与局限}
+\newcommand{\CGKeyA}{离线枚举 188,520次}
+\newcommand{\CGKeyB}{真机轨迹 36/36吻合}
+\newcommand{\CGKeyC}{切桶裁决 U→P/F}
+\newcommand{\CGDetails}{支持 Vega-Lite/Mosaic 双前端（45 联动+53 对照），78 组配置 188,520 次检验零误报，性质 244/244 对齐；36 条真机轨迹（误差 ≤ 0.5 px、零泄漏）证实联合补证消除盲区。局限：基于合成双世界与有限域假设。}
+\newcommand{\CGTeam}{小组分工}
+\newcommand{\CGOne}{范玉玺（组长）：理论判据推导、三值验证内核与真机分叉实验}
+\newcommand{\CGTwo}{周昱醒（组员）：声明式前端规格解析、界面构建与数据评测}
+\newcommand{\CGThree}{共同协作：基线对比设计、实验可复现核验与展板海报制作}
+\newcommand{\CGNote}{基于 Vega / Vega-Lite 6 开源运行时与课程展板模板构建，全部实验均在离线本地环境完成。}
+\newcommand{\CGCredit}{参考文献：Kindlmann 与 Scheidegger, Algebraic Vis Design, IEEE TVCG 2014; Satyanarayan 等, Vega-Lite, IEEE TVCG 2017.}
+\newcommand{\CGAsset}{工具与数据：离线 Chromium 159、Vega-Lite 6.4.1、公开标准样例语料及合成双世界基准集。}
+\newcommand{\CGLink}{代码仓库}
