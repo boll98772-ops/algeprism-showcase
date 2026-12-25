@@ -1,0 +1,35 @@
+{
+  "caption": [
+    "Original A",
+    "Original B",
+    "Repeated margins B",
+    "Joint counts B (see summary_case1.csv for A)"
+  ],
+  "crop_xyxy_pixels": {
+    "original": [
+      240,
+      290,
+      2640,
+      1020
+    ],
+    "with_evidence": [
+      240,
+      290,
+      2640,
+      1750
+    ]
+  },
+  "panels": [
+    "arm0_worldA.png",
+    "arm0_worldB.png",
+    "arm1_worldB.png",
+    "arm2_worldB.png"
+  ],
+  "source_panels": [
+    "public/6f3b3adfa9e6d4d6cf/cell0/screen.png",
+    "public/0cb3694eb784d3e51c/cell0/screen.png",
+    "public/88e12ac05094437d73/cell0/screen.png",
+    "public/b663697e537b2f5fcf/cell0/screen.png"
+  ],
+  "archived_companion_not_bundled": "public/a77f9297f8e71a52e3/cell0/screen.png"
+}
